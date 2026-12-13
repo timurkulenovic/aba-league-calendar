@@ -105,9 +105,9 @@ match_id,round,group,date,time,datetime_iso,all_day,home,away,result,url,datetim
 101,ROUND 11,A,,,,true,Crvena zvezda Meridianbet,Borac Mozzart,,https://www.aba-liga.com/match/101/26/1/Overview/q1/1/home/crvena-zvezda-meridianbet-borac-mozzart/,TBA
 106,ROUND 11,B,,,,true,Partizan Mozzart Bet,Spartak Office Shoes,,https://www.aba-liga.com/match/106/26/1/Overview/q1/1/home/partizan-mozzart-bet-spartak-office-shoes/,TBA
 109,ROUND 11,B,,,,true,Mega Superbet,Bosna BH Telecom,,https://www.aba-liga.com/match/109/26/1/Overview/q1/1/home/mega-superbet-bosna-bh-telecom/,TBA
-107,ROUND 11,B,2026-12-13,10:00,2026-12-13T10:00:00+01:00,false,Dubai Basketball,Perspektiva Ilirija,,https://www.aba-liga.com/match/107/26/1/Overview/q1/1/home/dubai-basketball-perspektiva-ilirija/,"Sunday, 13.12.2026 10:00 CET (13:00 Dubai local time)"
-105,ROUND 11,A,2026-12-13,14:00,2026-12-13T14:00:00+01:00,false,Slovan Bratislava,HKK Široki TT Kabeli,,https://www.aba-liga.com/match/105/26/1/Overview/q1/1/home/slovan-bratislava-hkk-siroki-tt-kabeli/,"Sunday, 13.12.2026 14:00 CET"
-110,ROUND 11,B,2026-12-13,17:00,2026-12-13T17:00:00+01:00,false,Zadar,BC Vienna,,https://www.aba-liga.com/match/110/26/1/Overview/q1/1/home/zadar-bc-vienna/,"Sunday, 13.12.2026 17:00 CET"
+107,ROUND 11,B,2026-12-13,10:00,2026-12-13T10:00:00+01:00,false,Dubai Basketball,Perspektiva Ilirija,86 : 72,https://www.aba-liga.com/match/107/26/1/Overview/q1/1/home/dubai-basketball-perspektiva-ilirija/,"Sunday, 13.12.2026 10:00 CET (13:00 Dubai local time)"
+105,ROUND 11,A,2026-12-13,14:00,2026-12-13T14:00:00+01:00,false,Slovan Bratislava,HKK Široki TT Kabeli,85 : 70,https://www.aba-liga.com/match/105/26/1/Overview/q1/1/home/slovan-bratislava-hkk-siroki-tt-kabeli/,"Sunday, 13.12.2026 14:00 CET"
+110,ROUND 11,B,2026-12-13,17:00,2026-12-13T17:00:00+01:00,false,Zadar,BC Vienna,74 : 75,https://www.aba-liga.com/match/110/26/1/Overview/q1/1/home/zadar-bc-vienna/,"Sunday, 13.12.2026 17:00 CET"
 108,ROUND 11,B,2027-01-21,,2027-01-21,true,SC Derby,U-BT Cluj-Napoca,,https://www.aba-liga.com/match/108/26/1/Overview/q1/1/home/sc-derby-u-bt-cluj-napoca/,"Thursday, 21.01.2027"
 114,ROUND 12,A,2026-12-18,18:00,2026-12-18T18:00:00+01:00,false,Borac Mozzart,Cibona,,https://www.aba-liga.com/match/114/26/1/Overview/q1/1/home/borac-mozzart-cibona/,"Friday, 18.12.2026 18:00 CET"
 119,ROUND 12,B,2026-12-18,20:00,2026-12-18T20:00:00+01:00,false,Bosna BH Telecom,Spartak Office Shoes,,https://www.aba-liga.com/match/119/26/1/Overview/q1/1/home/bosna-bh-telecom-spartak-office-shoes/,"Friday, 18.12.2026 20:00 CET"
