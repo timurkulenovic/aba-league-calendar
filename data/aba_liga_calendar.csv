@@ -102,12 +102,12 @@ match_id,round,group,date,time,datetime_iso,all_day,home,away,result,url,datetim
 103,ROUND 11,A,,,,true,FMP MrBit,Cedevita Olimpija,,https://www.aba-liga.com/match/103/26/1/Overview/q1/1/home/fmp-mrbit-cedevita-olimpija/,TBA
 104,ROUND 11,A,2026-12-12,13:00,2026-12-12T13:00:00+01:00,false,Igokea m:tel,Krka,78 : 75,https://www.aba-liga.com/match/104/26/1/Overview/q1/1/home/igokea-m-tel-krka/,"Saturday, 12.12.2026 13:00 CET"
 102,ROUND 11,A,2026-12-12,18:00,2026-12-12T18:00:00+01:00,false,Cibona,Budućnost VOLI,78 : 89,https://www.aba-liga.com/match/102/26/1/Overview/q1/1/home/cibona-buducnost-voli/,"Saturday, 12.12.2026 18:00 CET"
-101,ROUND 11,A,,,,true,Crvena zvezda Meridianbet,Borac Mozzart,,https://www.aba-liga.com/match/101/26/1/Overview/q1/1/home/crvena-zvezda-meridianbet-borac-mozzart/,TBA
-106,ROUND 11,B,,,,true,Partizan Mozzart Bet,Spartak Office Shoes,,https://www.aba-liga.com/match/106/26/1/Overview/q1/1/home/partizan-mozzart-bet-spartak-office-shoes/,TBA
 109,ROUND 11,B,,,,true,Mega Superbet,Bosna BH Telecom,,https://www.aba-liga.com/match/109/26/1/Overview/q1/1/home/mega-superbet-bosna-bh-telecom/,TBA
 107,ROUND 11,B,2026-12-13,10:00,2026-12-13T10:00:00+01:00,false,Dubai Basketball,Perspektiva Ilirija,86 : 72,https://www.aba-liga.com/match/107/26/1/Overview/q1/1/home/dubai-basketball-perspektiva-ilirija/,"Sunday, 13.12.2026 10:00 CET (13:00 Dubai local time)"
 105,ROUND 11,A,2026-12-13,14:00,2026-12-13T14:00:00+01:00,false,Slovan Bratislava,HKK Široki TT Kabeli,85 : 70,https://www.aba-liga.com/match/105/26/1/Overview/q1/1/home/slovan-bratislava-hkk-siroki-tt-kabeli/,"Sunday, 13.12.2026 14:00 CET"
 110,ROUND 11,B,2026-12-13,17:00,2026-12-13T17:00:00+01:00,false,Zadar,BC Vienna,74 : 75,https://www.aba-liga.com/match/110/26/1/Overview/q1/1/home/zadar-bc-vienna/,"Sunday, 13.12.2026 17:00 CET"
+101,ROUND 11,A,2027-01-05,18:30,2027-01-05T18:30:00+01:00,false,Crvena zvezda Meridianbet,Borac Mozzart,,https://www.aba-liga.com/match/101/26/1/Overview/q1/1/home/crvena-zvezda-meridianbet-borac-mozzart/,"Tuesday, 05.01.2027 18:30 CET"
+106,ROUND 11,B,2027-01-05,20:30,2027-01-05T20:30:00+01:00,false,Partizan Mozzart Bet,Spartak Office Shoes,,https://www.aba-liga.com/match/106/26/1/Overview/q1/1/home/partizan-mozzart-bet-spartak-office-shoes/,"Tuesday, 05.01.2027 20:30 CET"
 108,ROUND 11,B,2027-01-21,,2027-01-21,true,SC Derby,U-BT Cluj-Napoca,,https://www.aba-liga.com/match/108/26/1/Overview/q1/1/home/sc-derby-u-bt-cluj-napoca/,"Thursday, 21.01.2027"
 114,ROUND 12,A,2026-12-18,18:00,2026-12-18T18:00:00+01:00,false,Borac Mozzart,Cibona,72 : 88,https://www.aba-liga.com/match/114/26/1/Overview/q1/1/home/borac-mozzart-cibona/,"Friday, 18.12.2026 18:00 CET"
 119,ROUND 12,B,2026-12-18,20:00,2026-12-18T20:00:00+01:00,false,Bosna BH Telecom,Spartak Office Shoes,76 : 83,https://www.aba-liga.com/match/119/26/1/Overview/q1/1/home/bosna-bh-telecom-spartak-office-shoes/,"Friday, 18.12.2026 20:00 CET"
@@ -128,6 +128,7 @@ match_id,round,group,date,time,datetime_iso,all_day,home,away,result,url,datetim
 128,ROUND 13,B,2026-12-27,18:00,2026-12-27T18:00:00+01:00,false,Spartak Office Shoes,Mega Superbet,83 : 74,https://www.aba-liga.com/match/128/26/1/Overview/q1/1/home/spartak-office-shoes-mega-superbet/,"Sunday, 27.12.2026 18:00 CET"
 123,ROUND 13,A,2026-12-27,19:00,2026-12-27T19:00:00+01:00,false,Cedevita Olimpija,HKK Široki TT Kabeli,76 : 57,https://www.aba-liga.com/match/123/26/1/Overview/q1/1/home/cedevita-olimpija-hkk-siroki-tt-kabeli/,"Sunday, 27.12.2026 19:00 CET"
 125,ROUND 13,A,2026-12-27,20:00,2026-12-27T20:00:00+01:00,false,Borac Mozzart,Igokea m:tel,84 : 82,https://www.aba-liga.com/match/125/26/1/Overview/q1/1/home/borac-mozzart-igokea-m-tel/,"Sunday, 27.12.2026 20:00 CET"
+130,ROUND 13,B,2026-12-28,18:00,2026-12-28T18:00:00+01:00,false,SC Derby,Zadar,83 : 97,https://www.aba-liga.com/match/130/26/1/Overview/q1/1/home/sc-derby-zadar/,"Monday, 28.12.2026 18:00 CET"
 139,ROUND 14,B,2027-01-02,16:00,2027-01-02T16:00:00+01:00,false,Zadar,Spartak Office Shoes,,https://www.aba-liga.com/match/139/26/1/Overview/q1/1/home/zadar-spartak-office-shoes/,"Saturday, 02.01.2027 16:00 CET"
 132,ROUND 14,A,2027-01-02,18:00,2027-01-02T18:00:00+01:00,false,Borac Mozzart,Budućnost VOLI,,https://www.aba-liga.com/match/132/26/1/Overview/q1/1/home/borac-mozzart-buducnost-voli/,"Saturday, 02.01.2027 18:00 CET"
 135,ROUND 14,A,2027-01-02,20:00,2027-01-02T20:00:00+01:00,false,FMP MrBit,Slovan Bratislava,,https://www.aba-liga.com/match/135/26/1/Overview/q1/1/home/fmp-mrbit-slovan-bratislava/,"Saturday, 02.01.2027 20:00 CET"
@@ -169,8 +170,8 @@ match_id,round,group,date,time,datetime_iso,all_day,home,away,result,url,datetim
 166,ROUND 17,B,2027-01-25,,2027-01-25,true,Dubai Basketball,Partizan Mozzart Bet,,https://www.aba-liga.com/match/166/26/1/Overview/q1/1/home/dubai-basketball-partizan-mozzart-bet/,"Monday, 25.01.2027"
 167,ROUND 17,B,2027-01-25,,2027-01-25,true,U-BT Cluj-Napoca,BC Vienna,,https://www.aba-liga.com/match/167/26/1/Overview/q1/1/home/u-bt-cluj-napoca-bc-vienna/,"Monday, 25.01.2027"
 180,ROUND 18,B,2027-01-19,,2027-01-19,true,BC Vienna,Spartak Office Shoes,,https://www.aba-liga.com/match/180/26/1/Overview/q1/1/home/bc-vienna-spartak-office-shoes/,"Tuesday, 19.01.2027"
+172,ROUND 18,A,2027-01-28,,2027-01-28,true,Budućnost VOLI,Igokea m:tel,,https://www.aba-liga.com/match/172/26/1/Overview/q1/1/home/buducnost-voli-igokea-m-tel/,"Thursday, 28.01.2027"
 179,ROUND 18,B,2027-01-28,,2027-01-28,true,Perspektiva Ilirija,U-BT Cluj-Napoca,,https://www.aba-liga.com/match/179/26/1/Overview/q1/1/home/perspektiva-ilirija-u-bt-cluj-napoca/,"Thursday, 28.01.2027"
-172,ROUND 18,A,2027-01-29,,2027-01-29,true,Budućnost VOLI,Igokea m:tel,,https://www.aba-liga.com/match/172/26/1/Overview/q1/1/home/buducnost-voli-igokea-m-tel/,"Friday, 29.01.2027"
 173,ROUND 18,A,2027-01-29,,2027-01-29,true,Cedevita Olimpija,Borac Mozzart,,https://www.aba-liga.com/match/173/26/1/Overview/q1/1/home/cedevita-olimpija-borac-mozzart/,"Friday, 29.01.2027"
 175,ROUND 18,A,2027-01-30,,2027-01-30,true,FMP MrBit,Krka,,https://www.aba-liga.com/match/175/26/1/Overview/q1/1/home/fmp-mrbit-krka/,"Saturday, 30.01.2027"
 171,ROUND 18,A,2027-01-31,,2027-01-31,true,HKK Široki TT Kabeli,Crvena zvezda Meridianbet,,https://www.aba-liga.com/match/171/26/1/Overview/q1/1/home/hkk-siroki-tt-kabeli-crvena-zvezda-meridianbet/,"Sunday, 31.01.2027"
